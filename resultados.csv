@@ -1,0 +1,13 @@
+escenario,condicion,snr_entrada_db,correlacion,snr_salida_db
+Índice de modulación,μ = 0.5,-,1.0000,80.85
+Índice de modulación,μ = 1.0,-,1.0000,74.13
+Índice de modulación,μ = 1.5,-,0.9666,8.42
+Ruido AWGN,SNR = 20 dB,20,0.9997,32.59
+Ruido AWGN,SNR = 10 dB,10,0.9967,20.06
+Ruido AWGN,SNR = 0 dB,0,0.9489,5.43
+Atenuación,ganancia = 1.0,20.0,0.9997,31.39
+Atenuación,ganancia = 0.5,14.0,0.9986,24.74
+Atenuación,ganancia = 0.1,0.0,0.9485,5.44
+Distorsión (recorte),sin recorte,-,1.0000,80.85
+Distorsión (recorte),recorte en ±1.2,-,0.9948,17.84
+Distorsión (recorte),recorte en ±0.8,-,0.9434,6.43
